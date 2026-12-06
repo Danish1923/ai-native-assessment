@@ -1,7 +1,7 @@
 # AI Usage Disclosure
 
 ## Tools Used
-- **Gemini** was used for architecture planning, drafting FastAPI/PostgreSQL/worker code, debugging environment issues, and drafting documentation structure.
+- **Gemini** was used for architecture planning, drafting FastAPI/PostgreSQL/worker staructure, debugging environment issues, and drafting documentation structure.
 
 ## Important Errors Caught & Fixed
 1. **Pytest Module Resolution (`ModuleNotFoundError: No module named 'app'`):** The generated `Makefile` invoked `pytest -v tests/` directly, which failed inside the container because `/workspace` was not on `sys.path`. Fixed by switching to `python -m pytest -v tests/`.
